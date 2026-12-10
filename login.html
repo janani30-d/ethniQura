@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | EthniQura</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- LOGIN CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<div class="eth-login-page">
+
+    <!-- TOP SETTINGS -->
+    <div class="eth-login-topbar">
+
+        <div class="eth-login-settings">
+
+            <button type="button"
+                class="eth-login-setting-btn"
+                id="ethLoginDarkToggle"
+                aria-label="Toggle dark mode"
+                title="Dark Mode">
+
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button type="button"
+                class="eth-login-setting-btn"
+                id="ethLoginRtlToggle"
+                aria-label="Toggle RTL mode"
+                title="RTL Mode">
+
+                <i class="fa-solid fa-right-left"></i>
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- MAIN LOGIN -->
+    <main class="eth-login-main">
+
+        <div class="eth-login-card">
+
+            <div class="eth-login-logo">
+                <a href="index.html" aria-label="Go to Home Page">
+    <img
+        src="images/logo.png"
+        class="eth-logo-light"
+        alt="EthniQura Logo"
+    >
+
+    <img
+        src="images/logo-dark.png"
+        class="eth-logo-dark"
+        alt="EthniQura Logo"
+    >
+    </a>
+</div>
+
+
+            <!-- HEADING -->
+            <div class="eth-login-heading">
+                <h1>Welcome Back</h1>
+                <p>Login to continue your EthniQura experience.</p>
+            </div>
+
+
+            <!-- LOGIN FORM -->
+            <form class="eth-login-form" id="ethLoginForm">
+
+                <!-- EMAIL -->
+                <div class="eth-login-input-group">
+
+                    <i class="fa-regular fa-envelope eth-login-input-icon"></i>
+
+                    <input
+                        type="email"
+                        id="ethLoginEmail"
+                        name="email"
+                        placeholder="Email Address"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="eth-login-input-group eth-login-password-group">
+
+                    <i class="fa-solid fa-lock eth-login-input-icon"></i>
+
+                    <input
+                        type="password"
+                        id="ethLoginPassword"
+                        name="password"
+                        placeholder="Password"
+                        autocomplete="current-password"
+                        required>
+
+                    <button
+                        type="button"
+                        class="eth-login-eye-btn"
+                        id="ethLoginPasswordToggle"
+                        aria-label="Show password">
+
+                        <i class="fa-regular fa-eye"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- REMEMBER + FORGOT -->
+                <div class="eth-login-options">
+
+                    <label class="eth-login-remember">
+
+                        <input type="checkbox"
+                            name="remember"
+                            id="ethLoginRemember">
+
+                        <span class="eth-login-checkmark"></span>
+
+                        <span class="eth-login-remember-text">
+                            Remember Me
+                        </span>
+
+                    </label>
+
+                    <a href="forgot-password.html"
+                        class="eth-login-forgot">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+                <button type="submit" class="eth-login-submit">
+                    Login
+                </button>
+
+            </form>
+
+
+            <!-- SOCIAL DIVIDER -->
+            <div class="eth-login-social-divider">
+                <span></span>
+                <p>Or Continue With</p>
+                <span></span>
+            </div>
+
+
+            <!-- SOCIAL LOGIN -->
+            <div class="eth-login-social-buttons">
+
+                <!-- FACEBOOK -->
+                <button type="button"
+                    class="eth-login-social-btn eth-login-facebook"
+                    aria-label="Continue with Facebook">
+
+                    <svg viewBox="0 0 24 24"
+                        width="23" height="23"
+                        aria-hidden="true">
+
+                        <path fill="#1877F2"
+                            d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.956.93-1.956 1.884v2.27h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+
+                        <path fill="#FFFFFF"
+                            d="M16.671 15.563l.532-3.49h-3.328v-2.27c0-.954.466-1.884 1.956-1.884h1.513v-2.97s-1.373-.236-2.686-.236c-2.741 0-4.533 1.672-4.533 4.697v2.663H7.078v3.49h3.047V24a12.2 12.2 0 0 0 3.75 0v-8.437z"/>
+
+                    </svg>
+
+                    <span>Facebook</span>
+
+                </button>
+
+
+                <!-- APPLE -->
+                <button type="button"
+                    class="eth-login-social-btn eth-login-apple"
+                    aria-label="Continue with Apple">
+
+                    <svg viewBox="0 0 24 24"
+                        width="23" height="23"
+                        aria-hidden="true">
+
+                        <path fill="#000000"
+                            d="M16.365 1.43c0 1.14-.417 2.205-1.25 3.195-.99 1.15-2.187 1.816-3.395 1.71a3.8 3.8 0 0 1-.029-.46c0-1.095.477-2.267 1.322-3.2.423-.474.96-.868 1.612-1.18.65-.308 1.265-.479 1.844-.508.018.148.026.296.026.443zM20.6 17.71c-.36.83-.79 1.594-1.29 2.293-.68.96-1.236 1.624-1.668 1.994-.67.616-1.39.931-2.164.95-.554 0-1.22-.158-1.995-.477-.777-.317-1.49-.475-2.14-.475-.682 0-1.414.158-2.198.475-.785.319-1.417.486-1.897.503-.742.032-1.48-.293-2.214-.976-.467-.402-1.048-1.09-1.743-2.064-.747-1.04-1.362-2.248-1.845-3.622-.517-1.484-.776-2.92-.776-4.308 0-1.594.344-2.969 1.033-4.123.542-.925 1.264-1.656 2.168-2.193.904-.538 1.882-.812 2.934-.83.576 0 1.332.178 2.273.527.94.35 1.544.528 1.81.528.2 0 .872-.207 2.01-.62 1.077-.38 1.988-.538 2.735-.476 2.022.164 3.54.96 4.548 2.39-1.81 1.096-2.705 2.63-2.687 4.597.017 1.533.573 2.809 1.665 3.822.495.466 1.05.826 1.666 1.079-.133.384-.274.756-.425 1.115z"/>
+
+                    </svg>
+
+                    <span>Apple</span>
+
+                </button>
+
+
+                <!-- GOOGLE -->
+                <button type="button"
+                    class="eth-login-social-btn eth-login-google"
+                    aria-label="Continue with Google">
+
+                    <svg viewBox="0 0 48 48"
+                        width="23" height="23"
+                        aria-hidden="true">
+
+                        <path fill="#4285F4"
+                            d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.6-4.1 6v5.1h6.6c3.9-3.6 6.1-8.7 6.1-14.8z"/>
+
+                        <path fill="#34A853"
+                            d="M24 44c5.5 0 10.1-1.8 13.5-4.8l-6.6-5.1c-1.8 1.2-4.1 2-6.9 2-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3C9.2 39.5 16.1 44 24 44z"/>
+
+                        <path fill="#FBBC05"
+                            d="M12.6 27.7a12 12 0 0 1 0-7.4V15H5.8a20 20 0 0 0 0 18z"/>
+
+                        <path fill="#EA4335"
+                            d="M24 12.1c3 0 5.7 1 7.8 3.1l5.9-5.9C34.1 5.8 29.5 4 24 4 16.1 4 9.2 8.5 5.8 15l6.8 5.3c1.6-4.8 6.1-8.2 11.4-8.2z"/>
+
+                    </svg>
+
+                    <span>Google</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- REGISTER LINK -->
+            <div class="eth-login-register">
+
+                <p>
+                    Don't have an account?
+
+                    <a href="register.html">
+                        Register Now
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- DECORATIVE ELEMENT -->
+            <div class="eth-login-card-decoration">
+                <i class="fa-solid fa-spa"></i>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

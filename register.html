@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | EthniQura</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <div class="eth-register-page">
+
+        <!-- TOP SETTINGS -->
+        <div class="eth-register-topbar">
+
+            <div class="eth-register-settings">
+
+                <button type="button"
+                    class="eth-register-setting-btn"
+                    id="ethRegisterDarkToggle"
+                    aria-label="Toggle dark mode">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+
+                <button type="button"
+                    class="eth-register-setting-btn"
+                    id="ethRegisterRtlToggle"
+                    aria-label="Toggle RTL">
+                    <i class="fa-solid fa-right-left"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- REGISTER MAIN -->
+        <main class="eth-register-main">
+
+            <div class="eth-register-card">
+
+                <!-- LOGO -->
+                <div class="eth-register-logo">
+                    <a href="index.html" aria-label="Go to Home Page">
+
+                    <img src="images/logo.png"
+                        class="eth-logo-light"
+                        alt="EthniQura Logo">
+
+                    <img src="images/logo-dark.png"
+                        class="eth-logo-dark"
+                        alt="EthniQura Logo">
+                    </a>
+
+                </div>
+
+
+                <!-- HEADING -->
+                <div class="eth-register-header">
+
+                    <h1 class="eth-register-heading">
+                        Create Your Account
+                    </h1>
+
+                    <p class="eth-register-subtitle">
+                        Join EthniQura and discover your style.
+                    </p>
+
+                </div>
+
+
+                <!-- REGISTER FORM -->
+                <form class="eth-register-form" id="ethRegisterForm">
+
+                    <!-- FULL NAME -->
+                    <div class="eth-register-input-group">
+
+                        <label for="ethRegisterName">
+                            Full Name
+                        </label>
+
+                        <div class="eth-register-input-wrapper">
+
+                            <i class="fa-regular fa-user eth-register-input-icon"></i>
+
+                            <input type="text"
+                                id="ethRegisterName"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="eth-register-input-group">
+
+                        <label for="ethRegisterEmail">
+                            Email Address
+                        </label>
+
+                        <div class="eth-register-input-wrapper">
+
+                            <i class="fa-regular fa-envelope eth-register-input-icon"></i>
+
+                            <input type="email"
+                                id="ethRegisterEmail"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MOBILE NUMBER -->
+                    <div class="eth-register-input-group">
+
+                        <label for="ethRegisterPhone">
+                            Mobile Number
+                        </label>
+
+                        <div class="eth-register-input-wrapper">
+
+                            <i class="fa-solid fa-phone eth-register-input-icon"></i>
+
+                            <input type="tel"
+                                id="ethRegisterPhone"
+                                name="phone"
+                                placeholder="Enter your mobile number"
+                                autocomplete="tel"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="eth-register-input-group">
+
+                        <label for="ethRegisterPassword">
+                            Password
+                        </label>
+
+                        <div class="eth-register-input-wrapper eth-register-password-group">
+
+                            <i class="fa-solid fa-lock eth-register-input-icon"></i>
+
+                            <input type="password"
+                                id="ethRegisterPassword"
+                                name="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                required>
+
+                            <button type="button"
+                                class="eth-register-eye-btn"
+                                id="ethRegisterPasswordToggle"
+                                aria-label="Show password">
+
+                                <i class="fa-regular fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="eth-register-input-group">
+
+                        <label for="ethRegisterConfirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="eth-register-input-wrapper eth-register-password-group">
+
+                            <i class="fa-solid fa-lock eth-register-input-icon"></i>
+
+                            <input type="password"
+                                id="ethRegisterConfirmPassword"
+                                name="confirmPassword"
+                                placeholder="Re-enter your password"
+                                autocomplete="new-password"
+                                required>
+
+                            <button type="button"
+                                class="eth-register-eye-btn"
+                                id="ethRegisterConfirmPasswordToggle"
+                                aria-label="Show confirm password">
+
+                                <i class="fa-regular fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TERMS -->
+                    <div class="eth-register-terms">
+
+                        <label class="eth-register-terms-label">
+
+                            <input type="checkbox"
+                                id="ethRegisterTerms"
+                                name="terms"
+                                required>
+
+                            <span>
+                                I agree to the
+                                <a href="terms.html">Terms & Conditions</a>
+                                and
+                                <a href="privacy.html">Privacy Policy</a>.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- CREATE ACCOUNT BUTTON -->
+                    <button type="submit" class="eth-register-submit">
+                        Create Account
+                    </button>
+
+                </form>
+
+
+                <!-- SOCIAL DIVIDER -->
+                <div class="eth-register-social-divider">
+                    <span>Or Sign Up With</span>
+                </div>
+
+
+                <!-- SOCIAL REGISTER -->
+                <div class="eth-register-social-buttons">
+
+                    <!-- FACEBOOK -->
+                    <button type="button"
+                        class="eth-register-social-btn eth-register-facebook"
+                        aria-label="Sign up with Facebook">
+
+                        <svg viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.438H7.078v-3.49h3.047V9.41c0-3.026 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.977h-1.514c-1.49 0-1.955.93-1.955 1.884v2.262h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+                        </svg>
+
+                        <span>Facebook</span>
+
+                    </button>
+
+
+                    <!-- APPLE -->
+                    <button type="button"
+                        class="eth-register-social-btn eth-register-apple"
+                        aria-label="Sign up with Apple">
+
+                       <svg viewBox="0 0 24 24"
+                        width="23" height="23"
+                        aria-hidden="true">
+
+                        <path fill="#000000"
+                            d="M16.365 1.43c0 1.14-.417 2.205-1.25 3.195-.99 1.15-2.187 1.816-3.395 1.71a3.8 3.8 0 0 1-.029-.46c0-1.095.477-2.267 1.322-3.2.423-.474.96-.868 1.612-1.18.65-.308 1.265-.479 1.844-.508.018.148.026.296.026.443zM20.6 17.71c-.36.83-.79 1.594-1.29 2.293-.68.96-1.236 1.624-1.668 1.994-.67.616-1.39.931-2.164.95-.554 0-1.22-.158-1.995-.477-.777-.317-1.49-.475-2.14-.475-.682 0-1.414.158-2.198.475-.785.319-1.417.486-1.897.503-.742.032-1.48-.293-2.214-.976-.467-.402-1.048-1.09-1.743-2.064-.747-1.04-1.362-2.248-1.845-3.622-.517-1.484-.776-2.92-.776-4.308 0-1.594.344-2.969 1.033-4.123.542-.925 1.264-1.656 2.168-2.193.904-.538 1.882-.812 2.934-.83.576 0 1.332.178 2.273.527.94.35 1.544.528 1.81.528.2 0 .872-.207 2.01-.62 1.077-.38 1.988-.538 2.735-.476 2.022.164 3.54.96 4.548 2.39-1.81 1.096-2.705 2.63-2.687 4.597.017 1.533.573 2.809 1.665 3.822.495.466 1.05.826 1.666 1.079-.133.384-.274.756-.425 1.115z"/>
+
+                    </svg>
+
+                        <span>Apple</span>
+
+                    </button>
+
+
+                    <!-- GOOGLE -->
+                    <button type="button"
+                        class="eth-register-social-btn eth-register-google"
+                        aria-label="Sign up with Google">
+
+                        <svg viewBox="0 0 48 48"
+                            xmlns="http://www.w3.org/2000/svg">
+
+                            <path fill="#4285F4"
+                                d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.8 6.1-15z"/>
+
+                            <path fill="#34A853"
+                                d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.1 1.9-6.9 1.9-5.3 0-9.8-3.6-11.4-8.4H5.8v5.2C9.2 39.4 16 44 24 44z"/>
+
+                            <path fill="#FBBC05"
+                                d="M12.6 27.5a12 12 0 0 1 0-7.1v-5.2H5.8a20 20 0 0 0 0 17.5l6.8-5.2z"/>
+
+                            <path fill="#EA4335"
+                                d="M24 12c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 6 29.5 4 24 4 16 4 9.2 8.6 5.8 15.2l6.8 5.2C14.2 15.6 18.7 12 24 12z"/>
+
+                        </svg>
+
+                        <span>Google</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- LOGIN LINK -->
+                <div class="eth-register-login">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </div>
+
+
+                <!-- DECORATION -->
+                <div class="eth-register-decoration">
+                    ✿
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- SHARED SETTINGS + REGISTER JAVASCRIPT -->
+    <script src="js/ethniqura-settings.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
