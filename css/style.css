@@ -30796,3 +30796,175 @@ html[dir="rtl"] .eth-scroll-top {
         left: 15px;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FESTIVE HEADING - CENTER ONLY */
+
+.eth-home1-festive-heading {
+    width: 100%;
+    text-align: center;
+}
+
+.eth-home1-festive-eyebrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eth-home1-festive-heading h2,
+.eth-home1-festive-description {
+    text-align: center;
+}
+
+.eth-home1-festive-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CENTER HEADING ACROSS THE FULL SECTION */
+
+.eth-home1-festive-heading {
+    width: calc(100% + 51.515%);
+    margin-left: -51.515%;
+    text-align: center;
+}
+
+.eth-home1-festive-eyebrow {
+    justify-content: center;
+}
+
+.eth-home1-festive-heading h2,
+.eth-home1-festive-description {
+    text-align: center;
+}
+
+.eth-home1-festive-divider {
+    justify-content: center;
+}
+/* FIX - FESTIVE PRODUCT CARD CORNER BORDER */
+
+.eth-festive-best-card {
+    position: relative;
+    border: 1px solid #B89560 !important;
+    border-radius: 18px !important;
+    overflow: hidden !important;
+    box-sizing: border-box;
+    background: #302329;
+}
+
+/* Keep inner content inside rounded corners */
+.eth-festive-best-image,
+.eth-festive-best-details {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.eth-festive-best-image {
+    overflow: hidden;
+    border-radius: 17px 17px 0 0;
+}
+
+.eth-festive-best-details {
+    border-radius: 0 0 17px 17px;
+}
+
+/* Featured card also gets same border */
+.eth-festive-best-featured {
+    border: 1px solid #B89560 !important;
+    border-radius: 18px !important;
+}
+/* Space between login heading and email input */
+.eth-login-form {
+    margin-top: 28px;
+}
+/* ==========================================
+   ETHNIQURA LOGIN - DARK MODE GOLD TEXT
+========================================== */
+
+html.dark-mode .eth-login-page .eth-login-heading h1,
+html.dark-mode .eth-login-page .eth-login-heading p,
+html.dark-mode .eth-login-page .eth-login-register p,
+html.dark-mode .eth-login-page .eth-login-register a,
+html.dark-mode .eth-login-page .eth-login-forgot,
+html.dark-mode .eth-login-page .eth-login-remember-text,
+html.dark-mode .eth-login-page .eth-login-social-divider p,
+body.dark-mode .eth-login-page .eth-login-heading h1,
+body.dark-mode .eth-login-page .eth-login-heading p,
+body.dark-mode .eth-login-page .eth-login-register p,
+body.dark-mode .eth-login-page .eth-login-register a,
+body.dark-mode .eth-login-page .eth-login-forgot,
+body.dark-mode .eth-login-page .eth-login-remember-text,
+body.dark-mode .eth-login-page .eth-login-social-divider p {
+    color: #B89560 !important;
+}
+
+/* Input text and placeholder */
+html.dark-mode .eth-login-page input,
+body.dark-mode .eth-login-page input {
+    color: #B89560 !important;
+}
+
+html.dark-mode .eth-login-page input::placeholder,
+body.dark-mode .eth-login-page input::placeholder {
+    color: #B89560 !important;
+    opacity: 0.8;
+}
+
+/* Icons */
+html.dark-mode .eth-login-page .eth-login-input-icon,
+html.dark-mode .eth-login-page .eth-login-eye-btn,
+body.dark-mode .eth-login-page .eth-login-input-icon,
+body.dark-mode .eth-login-page .eth-login-eye-btn {
+    color: #B89560 !important;
+}
+/* Dark Mode - Remove Gold from Selected Text */
+
+html.dark-mode .eth-login-page .eth-login-input-group input::placeholder,
+html.dark-mode .eth-login-page .eth-login-social-divider p,
+html.dark-mode .eth-login-page .eth-login-register p,
+body.dark-mode .eth-login-page .eth-login-input-group input::placeholder,
+body.dark-mode .eth-login-page .eth-login-social-divider p,
+body.dark-mode .eth-login-page .eth-login-register p {
+    color: #F8F3ED !important;
+    opacity: 1;
+}
+/* Login Description Font Size */
+.eth-login-heading p {
+    font-size: 16px !important;
+    line-height: 1.4;
+}
+/* LOGIN LOGO */
+.eth-login-logo img {
+    width: 180px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* REGISTER LOGO */
+.eth-register-logo img {
+    width: 180px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+    .eth-login-logo img,
+    .eth-register-logo img {
+        width: 155px;
+    }
+}

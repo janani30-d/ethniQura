@@ -58,90 +58,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    /* ==========================================
-       DARK MODE
-    ========================================== */
-
-    const savedTheme = localStorage.getItem("ethniqura-theme");
-
-    if (savedTheme === "dark") {
-        document.documentElement.classList.add("dark-mode");
-    }
-
-    function updateDarkIcon() {
-
-        if (!darkToggle) return;
-
-        const icon = darkToggle.querySelector("i");
-
-        if (!icon) return;
-
-        const isDark = document.documentElement.classList.contains(
-            "dark-mode"
-        );
-
-        icon.className = isDark
-            ? "fa-solid fa-sun"
-            : "fa-solid fa-moon";
-
-    }
-
-    updateDarkIcon();
-
-    if (darkToggle) {
-
-        darkToggle.addEventListener("click", function () {
-
-            document.documentElement.classList.toggle("dark-mode");
-
-            const isDark = document.documentElement.classList.contains(
-                "dark-mode"
-            );
-
-            localStorage.setItem(
-                "ethniqura-theme",
-                isDark ? "dark" : "light"
-            );
-
-            updateDarkIcon();
-
+    
         });
 
-    }
+    
 
 
-    /* ==========================================
-       RTL TOGGLE
-    ========================================== */
-
-    const savedDirection = localStorage.getItem("ethniqura-direction");
-
-    if (savedDirection === "rtl") {
-        document.documentElement.setAttribute("dir", "rtl");
-    }
-
-    if (rtlToggle) {
-
-        rtlToggle.addEventListener("click", function () {
-
-            const currentDirection =
-                document.documentElement.getAttribute("dir");
-
-            const newDirection =
-                currentDirection === "rtl" ? "ltr" : "rtl";
-
-            document.documentElement.setAttribute("dir", newDirection);
-
-            localStorage.setItem(
-                "ethniqura-direction",
-                newDirection
-            );
-
-        });
-
-    }
-
-
+    
     /* ==========================================
        CLOSE MOBILE MENU AFTER NAVIGATION
     ========================================== */
@@ -194,7 +117,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-});
 
 
 
@@ -2179,154 +2101,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-/* ==========================================
-   ETHNIQURA
-   GLOBAL DARK MODE + RTL SETTINGS
-========================================== */
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const html = document.documentElement;
-
-    // Shared storage keys for ALL EthniQura pages
-    const THEME_KEY = "ethniqura_theme";
-    const RTL_KEY = "ethniqura_rtl";
-
-    // Main page + Login page button IDs
-    const darkButtons = document.querySelectorAll(
-        "#ethDarkToggle, #ethLoginDarkToggle"
-    );
-
-    const rtlButtons = document.querySelectorAll(
-        "#ethRtlToggle, #ethLoginRtlToggle"
-    );
-
-    /* ==================================
-       APPLY DARK MODE
-    ================================== */
-
-    function applyDarkMode(enabled) {
-
-        html.classList.toggle("dark-mode", enabled);
-
-        // Update dark mode icons
-        darkButtons.forEach(function (button) {
-
-            const icon = button.querySelector("i, svg");
-
-            if (icon && icon.tagName.toLowerCase() === "i") {
-                icon.classList.remove("fa-moon", "fa-sun");
-                icon.classList.add(enabled ? "fa-sun" : "fa-moon");
-            }
-
-            button.setAttribute(
-                "aria-label",
-                enabled ? "Switch to light mode" : "Switch to dark mode"
-            );
-
-            button.setAttribute(
-                "title",
-                enabled ? "Switch to light mode" : "Switch to dark mode"
-            );
-
-            button.setAttribute(
-                "aria-pressed",
-                enabled ? "true" : "false"
-            );
-        });
-    }
-
-    /* ==================================
-       APPLY RTL
-    ================================== */
-
-    function applyRTL(enabled) {
-
-        html.setAttribute("dir", enabled ? "rtl" : "ltr");
-
-        rtlButtons.forEach(function (button) {
-
-            button.setAttribute(
-                "aria-label",
-                enabled ? "Switch to LTR" : "Switch to RTL"
-            );
-
-            button.setAttribute(
-                "title",
-                enabled ? "Switch to LTR" : "Switch to RTL"
-            );
-
-            button.setAttribute(
-                "aria-pressed",
-                enabled ? "true" : "false"
-            );
-        });
-    }
-
-    /* ==================================
-       LOAD SAVED SETTINGS
-    ================================== */
-
-    const savedTheme = localStorage.getItem(THEME_KEY);
-    const savedRTL = localStorage.getItem(RTL_KEY);
-
-    applyDarkMode(savedTheme === "dark");
-    applyRTL(savedRTL === "true");
-
-    /* ==================================
-       DARK MODE BUTTON CLICK
-    ================================== */
-
-    darkButtons.forEach(function (button) {
-
-        button.addEventListener("click", function () {
-
-            const enableDark = !html.classList.contains("dark-mode");
-
-            localStorage.setItem(
-                THEME_KEY,
-                enableDark ? "dark" : "light"
-            );
-
-            applyDarkMode(enableDark);
-        });
-    });
-
-    /* ==================================
-       RTL BUTTON CLICK
-    ================================== */
-
-    rtlButtons.forEach(function (button) {
-
-        button.addEventListener("click", function () {
-
-            const enableRTL = html.getAttribute("dir") !== "rtl";
-
-            localStorage.setItem(
-                RTL_KEY,
-                enableRTL ? "true" : "false"
-            );
-
-            applyRTL(enableRTL);
-        });
-    });
-
-    /* ==================================
-       SYNC SETTINGS ACROSS TABS
-    ================================== */
-
-    window.addEventListener("storage", function (event) {
-
-        if (event.key === THEME_KEY) {
-            applyDarkMode(event.newValue === "dark");
-        }
-
-        if (event.key === RTL_KEY) {
-            applyRTL(event.newValue === "true");
-        }
-    });
-
-});
 
 
 

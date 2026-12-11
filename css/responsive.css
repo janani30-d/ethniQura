@@ -31229,3 +31229,141 @@ html[dir="rtl"] .eth-festival-primary-btn .fa-arrow-right {
     }
 
 }
+
+/* RTL MODE - MOVE SETTINGS BUTTONS TO LEFT */
+html[dir="rtl"] .eth-register-topbar {
+    direction: ltr;
+    justify-content: flex-start;
+}
+
+html[dir="rtl"] .eth-register-settings {
+    direction: ltr;
+    flex-direction: row;
+}
+
+/* HOME 1 - HERO CATEGORY SPACING FIX */
+
+.eth-home1-hero-categories {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding-left: 18px;
+}
+
+.eth-home1-hero-category {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-right: 22px;
+    box-sizing: border-box;
+}
+
+.eth-home1-hero-category span {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.eth-home1-hero-category strong,
+.eth-home1-hero-category small {
+    line-height: 1.5;
+}
+
+/* REMOVE CATEGORY SEPARATOR LINES */
+
+.eth-home1-hero-category {
+    border-right: none !important;
+    border-left: none !important;
+}
+
+.eth-home1-hero-category::before,
+.eth-home1-hero-category::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* HOME 2 - BEHIND SECTION RTL TEXT FIX */
+
+html[dir="rtl"] .eth-home2-behind-visual-overlay {
+    left: auto;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    padding: 30px 35px;
+    box-sizing: border-box;
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .eth-home2-behind-visual-label,
+html[dir="rtl"] .eth-home2-behind-visual-overlay h3,
+html[dir="rtl"] .eth-home2-behind-visual-overlay p {
+    width: 100%;
+    max-width: 100%;
+    text-align: right;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+}
+
+html[dir="rtl"] .eth-home2-behind-visual-line {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+html[dir="rtl"] .eth-home2-behind-content {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .eth-home2-behind-card-content {
+    direction: rtl;
+    text-align: right;
+}
+
+/* RTL - MOVE IMAGE OVERLAY CONTENT UP */
+
+html[dir="rtl"] .eth-home2-behind-visual-overlay {
+    transform: translateY(-45px) !important;
+}
+
+/* RTL - PARAGRAPH WIDTH AND WRAPPING FIX */
+
+html[dir="rtl"] .eth-home2-behind-visual-overlay p {
+    width: 85% !important;
+    max-width: 85% !important;
+    margin: 15px auto 0 !important;
+    padding: 0 10px !important;
+
+    direction: ltr !important;
+    text-align: center !important;
+
+    white-space: normal !important;
+    overflow: visible !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+    line-height: 1.7 !important;
+    box-sizing: border-box !important;
+}
+
+.eth-home2-behind-visual-label {
+    color: #F8F3ED !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+/* HOME 2 - FINAL CTA REMOVE INNER ARCH */
+
+.eth-home2-final-cta-container {
+    border-radius: 12px;
+}
+
+.eth-home2-final-cta-container::before,
+.eth-home2-final-cta-container::after {
+    display: none !important;
+    content: none !important;
+}
+
+.eth-home2-cta-content::before,
+.eth-home2-cta-content::after {
+    display: none !important;
+    content: none !important;
+}
