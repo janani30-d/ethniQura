@@ -30968,3 +30968,20 @@ body.dark-mode .eth-login-page .eth-login-register p {
         width: 155px;
     }
 }
+
+/* LOGIN PAGE - DARK MODE DESCRIPTION COLOR */
+
+html.dark-mode .eth-login-heading p,
+body.dark-mode .eth-login-heading p {
+    color: #E8DFE2 !important;
+}
+
+/* LOGIN DESCRIPTION - DARK MODE COLOR FIX */
+
+.dark-mode .eth-login-page .eth-login-heading p,
+html.dark-mode .eth-login-page .eth-login-heading p,
+body.dark-mode .eth-login-page .eth-login-heading p,
+.eth-login-page.dark-mode .eth-login-heading p {
+    color: #E8DFE2 !important;
+    -webkit-text-fill-color: #E8DFE2 !important;
+}
