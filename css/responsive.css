@@ -1683,7 +1683,7 @@ html[dir="rtl"] .eth-home1-category-divider {
     }
 
     .eth-home1-arrivals-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 22px;
     }
 
@@ -2762,12 +2762,12 @@ html[dir="rtl"] .eth-home1-story-btn:hover i {
     }
 
     .eth-home1-featured-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px;
     }
 
     .eth-home1-featured-card:last-child {
-        grid-column: 2 / 3;
+        grid-column: auto;
     }
 
     .eth-home1-featured-heading {
@@ -19641,9 +19641,9 @@ html[dir="rtl"] .eth-lehenga-look-footer-line:last-child::after {
     }
 
     .eth-lehenga-final-container {
-        grid-template-columns: 1fr 0.9fr;
+        grid-template-columns: 0.9fr 1.1fr;
         min-height: 370px;
-        gap: 20px;
+        gap: 12px;
     }
 
     .eth-lehenga-final-content {
@@ -19672,6 +19672,7 @@ html[dir="rtl"] .eth-lehenga-look-footer-line:last-child::after {
 
     .eth-lehenga-final-image {
         height: 390px;
+        transform: translateX(-55px);
     }
 }
 
@@ -19715,6 +19716,7 @@ html[dir="rtl"] .eth-lehenga-look-footer-line:last-child::after {
         max-width: 520px;
         height: 420px;
         margin: 0 auto;
+        transform: none;
     }
 }
 
@@ -31071,24 +31073,19 @@ html[dir="rtl"] .eth-festival-primary-btn .fa-arrow-right {
 
 }
 
-/* IPAD PRO - CENTER LAST ARRIVAL CARD */
+/* IPAD PRO - TWO ARRIVALS PER ROW */
 @media (min-width: 1024px) and (max-width: 1100px) {
 
     .eth-home1-arrivals-grid {
         display: grid;
-        grid-template-columns: repeat(6, minmax(0, 1fr));
-        gap: 25px 18px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
     }
 
     .eth-home1-arrival-card {
-        grid-column: span 2;
+        grid-column: auto;
         width: 100%;
         min-width: 0;
-    }
-
-    /* Fourth card centered in second row */
-    .eth-home1-arrival-card:nth-child(4) {
-        grid-column: 3 / span 2;
     }
 
 }
